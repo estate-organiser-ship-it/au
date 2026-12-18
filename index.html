@@ -289,6 +289,13 @@ footer .legal{margin-top:20px;font-size:.8rem;line-height:1.6;color:#8b887f;max-
   .gc-cta{margin-left:auto}
   .btn.gc-btn{background:transparent;border:1.5px solid var(--gold);box-shadow:none;
               color:var(--navy);font-weight:700;padding:15px 30px;font-size:1rem}
+
+  .bonuswrap{position:relative}
+  .bonusbox{position:absolute;right:10px;bottom:10px;width:30%;display:flex;flex-direction:column;align-items:flex-end}
+  .bonusbox img{width:100%;border-radius:6px;display:block;border:3px solid #C8A24B}
+  .bonustag{white-space:nowrap;background:#C8A24B;color:#1B2150;font:700 14px Inter,sans-serif;padding:5px 14px;border-radius:40px;margin-bottom:-12px;position:relative;z-index:2}
+  .bonuslabel{align-self:center;white-space:nowrap;text-align:center;background:#1B2150;color:#F2EBDC;font:700 13px/1.25 Inter,sans-serif;padding:6px 12px;border-radius:12px;margin-top:-18px;position:relative;z-index:2}
+  @media(max-width:520px){.bonustag{font-size:12px;padding:4px 10px}.bonuslabel{font-size:11px;padding:5px 9px}}
 </style>
 <!-- Microsoft UET tag -->
 <script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i)})(window,document,"script","uetq",{ti:"97273943",enableAutoSpaTracking:true});</script>
@@ -421,10 +428,14 @@ footer .legal{margin-top:20px;font-size:.8rem;line-height:1.6;color:#8b887f;max-
         <p class="micro">Add a Partner Copy for A$29 on the page right after payment, sent to their email</p>
       </div>
       <div class="tile featured">
-        <div class="tile-badge">Most people choose this</div><img class="tileimg" src="/assets/card-both.jpg?v=2" alt="The printed book and the digital edition together">
+        <div class="tile-badge">Most people choose this</div>
+        <div class="bonuswrap">
+          <img class="tileimg" src="/assets/card-printed-clean.jpg?v=3" alt="The printed book">
+          <div class="bonusbox"><span class="bonustag">+ Free bonus</span><img src="/assets/digital-crop.jpg" alt="The digital edition"><span class="bonuslabel">Digital Edition<br>included</span></div>
+        </div>
         <h4>The Printed Book</h4>
         <p class="t-price">$149 AUD</p>
-        <p class="t-sub">Free shipping, digital copy included free</p>
+        <p class="t-sub">Free shipping. <strong style="color:#1B2150">Free bonus: Digital Edition included ($79 on its own)</strong></p>
         <p class="foryou">For you if you want the book in your hands, to fill in with a pen and keep on the shelf.</p>
         <p class="desc">The printed book posted to you. A digital copy also lands in your inbox tonight at no extra cost. You don't have to use it.</p>
         <p class="bonus empty"></p>
