@@ -90,9 +90,34 @@ td .note{font-size:13.5px;color:var(--muted);margin:0;}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.theestateorganiser.com.au/"}, {"@type": "ListItem", "position": 2, "name": "The Aussie Estate Kit vs The Estate Organiser", "item": "https://www.theestateorganiser.com.au/the-aussie-estate-kit-vs-the-estate-organiser/"}]}</script>
 <!-- Microsoft UET tag -->
 <script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i)})(window,document,"script","uetq",{ti:"97273943",enableAutoSpaTracking:true});</script>
+<style>/* 22 Dec 2026 - phone buy buttons: one under the headline, one that stays at the bottom. Phones only. */
+.mbuy,.mbar{display:none}
+@media(max-width:700px){
+h1{font-size:27px;margin-bottom:12px}
+.mbuy{display:block;background:#fff;border:2px solid #C8A24B;border-radius:12px;overflow:hidden;margin:0 0 22px;text-align:center}
+.mbuy img{display:block;width:100%;height:150px;object-fit:cover;object-position:50% 45%}
+.mbuy .in{padding:14px 16px 16px}
+.mbuy b.h{display:block;font-size:21px;line-height:1.25;font-weight:400;margin:0 0 6px}
+.mbuy p{margin:0 0 10px;font-size:16px;line-height:1.45}
+.mbuy p.r{font-family:Avenir Next,Helvetica,Arial,sans-serif;font-size:13px;color:#5B574F;margin:10px 0 0}
+.mbuy .btn{display:block;padding:15px 10px;margin:0}
+.mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#1B2150;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+.mbar.on{transform:none}
+.mbar .btn{display:block;text-align:center;padding:14px 10px;margin:0}
+body{padding-bottom:76px}
+}</style>
 </head><body>
 <header><a href="/"><img src="/assets/logo-blog.png" alt="The Estate Organiser"></a></header>
 <main><h1>The Aussie Estate Kit: reviews, who sells it and how it compares</h1>
+<div class="mbuy">
+  <img src="/assets/book-closed-bench.jpg" alt="The Estate Organiser, printed and coil bound" width="900" height="579">
+  <div class="in">
+    <b class="h">Theirs you print at home. Ours arrives printed and bound.</b>
+    <p>Posted free in Australia, with the digital edition included.</p>
+    <a class="btn" href="https://checkout.theestateorganiser.au/printed-book-order">Get the printed book, A$149</a>
+    <p class="r">Rated 4.9 out of 5 on ProductReview</p>
+  </div>
+</div>
 <p class="lede">The Aussie Estate Kit is a digital kit sold by HELP SENIOR, LLC, a company registered in Delaware in the United States. It costs $69, $99 or $129 for three packs (shown as Christmas prices on 16 Dec 2026), arrives by email for you to print at home, and its customer reviews are on Trustpilot, where it showed a TrustScore of 4.7 from 486 reviews when we checked on 16 Dec 2026.</p>
 <p class="lede">If you searched for complaints, their own reviews page says the Trustpilot profile holds positive and critical reviews, with any company replies. That is the place to read them in buyers' own words. Their terms offer a 30 day money back guarantee by email.</p>
 <p class="lede">We make The Estate Organiser, so read the rest with that in mind. Ours is a bound book printed to order and posted to you, with the digital edition included, from Prestige Worldwright Pty Ltd, an Australian company. Below is what each of us publishes, side by side.</p>
@@ -237,6 +262,10 @@ function emailNear(el){var n=el,i=0;while(n&&i<6){var em=n.querySelector&&n.quer
 document.addEventListener('submit',function(e){var f=e.target;var em=f&&f.querySelector?f.querySelector('input[type=email]'):null;if(em&&em.value&&em.value.indexOf('@')>0)send(em.value.trim().toLowerCase())},true);
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('button,.btn,input[type=submit]'):null;if(!t||t.closest('form'))return;var em=emailNear(t);if(em&&em.value&&em.value.indexOf('@')>0)send(em.value.trim().toLowerCase())},true);
 }catch(e){}})();</script>
+
+<div class="mbar" id="mbar"><a class="btn" href="https://checkout.theestateorganiser.au/printed-book-order">Get the printed book, A$149</a></div>
+<script>/* 22 Dec 2026 - the bottom button shows once the top one has scrolled away, and hides while another buy button is on screen. */
+(function(){try{var bar=document.getElementById('mbar');if(!bar||!('IntersectionObserver' in window))return;var seen={};var els=[].slice.call(document.querySelectorAll('.mbuy,.ctaband'));var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[els.indexOf(e.target)]=e.isIntersecting});var any=false;for(var k in seen){if(seen[k])any=true}bar.classList.toggle('on',!any&&window.scrollY>200)},{threshold:0.05});els.forEach(function(el){io.observe(el)})}catch(e){}})();</script>
 
 <script>/* 12 Sep 2026 - carries the remembered traffic source across to the checkout link, so cold buyers get a lead_source too. Nothing visible. */
 (function(){try{document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="checkout.theestateorganiser."]'):null;if(!a)return;var s='';try{s=sessionStorage.getItem('eo_src')||''}catch(x){}if(!s)s='site '+location.pathname;var u=new URL(a.href);if(!u.searchParams.get('eo_src')){u.searchParams.set('eo_src',s.slice(0,200));a.href=u.toString()}},true)}catch(e){}})();</script>
